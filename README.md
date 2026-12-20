@@ -11,8 +11,8 @@
 
 | Investigation | Focus & Core Skills | Tech Stack |
 | :--- | :--- | :--- |
-| **🚨 [01. RDP Brute-Force Detection & Incident Response](./01-sentinel-rdp-bruteforce-detection)** | • Live Windows log ingestion (`AMA` / `DCR`)<br>• Custom `KQL` correlation rule (`4625` → `4624`)<br>• Defender XDR incident triage & SIEM workbook<br>• Executive SOC incident report | `Microsoft Sentinel`<br>`Defender XDR`<br>`KQL`<br>`Windows Server` |
-| **🦈 [02. NetSupport RAT Network Traffic Analysis](./02-wireshark-malware-traffic-analysis)** | • 30k+ packet PCAP forensic triage<br>• Victim & AD user attribution (`DHCP`/`Kerberos`)<br>• ClickFix PowerShell stager & C2 beacon detection<br>• Threat intel enrichment | `Wireshark`<br>`VirusTotal`<br>`AbuseIPDB` |
+| **🚨 [01. Sentinel Detection & Incident Response](./01-sentinel-rdp-bruteforce-detection)** | • Live Windows log ingestion (`AMA` / `DCR`)<br>• Custom `KQL` correlation rule (`4625` → `4624`)<br>• Defender XDR incident triage & SIEM workbook<br>• Executive SOC incident report | `Microsoft Sentinel`<br>`Defender XDR`<br>`KQL`<br>`Windows Server` |
+| **🦈 [02. Wireshark Network Traffic Analysis](./02-wireshark-malware-traffic-analysis)** | • 30k+ packet PCAP forensic triage<br>• Victim & AD user attribution (`DHCP`/`Kerberos`)<br>• ClickFix PowerShell stager & C2 beacon detection<br>• Threat intel enrichment | `Wireshark`<br>`VirusTotal`<br>`AbuseIPDB` |
 | **🎣 [03. Phishing Email Header & IOC Investigation](./03-phishing-email-header-analysis)** | • SMTP header & relay chain analysis<br>• `SPF` / `DKIM` / `DMARC` failure verification<br>• Spoofed M365 lure & defanged IOC extraction<br>• Email gateway containment playbook | `Google Admin Toolbox`<br>`VirusTotal`<br>`AbuseIPDB` |
 
 ---
